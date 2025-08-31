@@ -1,0 +1,10 @@
+{
+  "last_updated": "2025-08-30T21:30:00-06:00",
+  "schema_version": "v0.1",
+  "migrations_applied": [],
+  "backend": { "api_routes": [], "breaking_changes": [] },
+  "frontend": { "pages": [], "notas": [] },
+  "security": { "rls_status": "pendiente", "todos": [] },
+  "open_questions": [],
+  "next_actions": []
+}
